@@ -14,6 +14,7 @@ jobs:
   prepare:
     name: Prepare
     runs-on: ubuntu-latest
+    if: github.repository == 'semicolonTransistor/ha-fah-app'
     outputs:
       architectures: ${{ steps.info.outputs.architectures }}
       build_matrix: ${{ steps.matrix.outputs.matrix }}
