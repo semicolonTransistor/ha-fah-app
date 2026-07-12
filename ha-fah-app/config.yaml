@@ -1,0 +1,17 @@
+name: "Folding@Home V8 Client"
+description: "An Home Assistant App for running the updated V8 client(Bastet)"
+version: "0.0.1"
+slug: ha-fah-app
+init: false
+arch:
+  - amd64
+map:
+  - type: data
+    read_only: false
+options:
+  account_token: null
+  machine_name: "homeassistant"
+schema:
+  account_token: str
+  machine_name: str
+image: ghcr.io/semicolonTransistor/ha-fah-app
