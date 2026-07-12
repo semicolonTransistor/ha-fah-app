@@ -14,4 +14,4 @@ options:
 schema:
   account_token: str
   machine_name: str
-image: ghcr.io/semicolonTransistor/ha-fah-app
+image: ghcr.io/semicolontransistor/ha-fah-app
