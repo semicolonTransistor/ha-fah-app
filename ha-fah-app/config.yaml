@@ -1,6 +1,6 @@
 name: "Folding@Home V8 Client"
 description: "An Home Assistant App for running the updated V8 client(Bastet)"
-version: "0.0.1"
+version: "0.0.2"
 slug: ha-fah-app
 init: false
 arch:

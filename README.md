@@ -1,21 +1,25 @@
-# Example Home Assistant app repository
+# [Folding@Home V8 Client](./ha-fah-app)
 
-This repository can be used as a "blueprint" for app development to help you get started.
+<!-- ![Supports aarch64 Architecture][aarch64-shield] -->
 
-Apps documentation: <https://developers.home-assistant.io/docs/apps>
-
-[![Open your Home Assistant instance and show the app store with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_store.svg)](https://my.home-assistant.io/redirect/supervisor_store/?repository_url=https%3A%2F%2Fgithub.com%2Fhome-assistant%2Fapps-example)
-
-## Apps
-
-This repository contains the following apps
-
-### [Example app](./example)
-
-![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
 
-_Example app to use as a blueprint for new apps._
+A simplified, app for running the V8 [Folding@Home](https://foldingathome.org/) client. Allows you to use the excess computing
+power of your Homeassistant server to contribute to a global distributed supercomputing project that helps with fighting disease.
+
+Currently only supports AMD64 architecture, support for ARM64 is in theory possible but I currently lack hardware to test it.
+
+GPU folding is not supported.
+
+## Change Log
+
+### 0.0.1
+
+Initial release. FaH client version 8.5.5.
+
+### 0.0.2
+
+Bumped FaH client version to 8.5.6.
 
 <!--
 
